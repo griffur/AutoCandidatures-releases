@@ -25,8 +25,9 @@ Sur macOS 14 ou plus ancien : clic droit sur l'app › **Ouvrir** › **Ouvrir**
 
 ## Ensuite
 
-L'app guide la configuration (profil, CV, documents, adresse Apple Mail, clé OpenAI facultative).
-Répondre **Autoriser** quand macOS demande l'accès à Mail, Safari ou System Events.
+Un assistant de bienvenue guide la configuration : profil, CV et documents, adresse Apple Mail, clé OpenAI facultative,
+puis la question Job-Room (« Non » par défaut : Job-Room ne sert qu'aux personnes inscrites au chômage).
+Il peut être terminé plus tard. Répondre **Autoriser** quand macOS demande l'accès à Mail (ou à Safari si Job-Room est utilisé).
 
 ## Mettre à jour
 
